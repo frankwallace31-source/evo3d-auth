@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Retorno de autorização</title>
+<h1>Retorno de autorização</h1>
+<p>Copie o código abaixo para o seu programa.</p>
+<pre id="c">Nenhum código recebido.</pre>
+<script>
+var c = new URLSearchParams(location.search).get("code");
+if (c) document.getElementById("c").textContent = c;
+</script>
+</html>
